@@ -1,0 +1,35 @@
+{
+  "name": "returning-dust",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A text-first wuxia / xianxia life-sim and hexcrawl with a deterministic headless simulation core.",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "build:single": "vite build --mode single",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.core.json --noEmit && tsc -p tsconfig.app.json --noEmit && tsc -p tsconfig.node.json --noEmit",
+    "test": "vitest run",
+    "soak": "tsx src/cli/soak.ts",
+    "bot": "tsx src/cli/bot.ts",
+    "sage": "tsx src/cli/sage.ts",
+    "atlas": "tsx src/cli/atlas.ts",
+    "verify": "npm run typecheck && npm run test && npm run soak -- --years 50 --seeds 3 && npm run bot -- --runs 6 --steps 700"
+  },
+  "dependencies": {
+    "@fontsource/alegreya": "^5.3.1",
+    "@fontsource/alegreya-sc": "^5.3.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}
