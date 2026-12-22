@@ -2,6 +2,7 @@
   "name": "returning-dust",
   "private": true,
   "version": "0.1.0",
+  "license": "MIT",
   "type": "module",
   "description": "A text-first wuxia / xianxia life-sim and hexcrawl with a deterministic headless simulation core.",
   "scripts": {

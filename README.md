@@ -48,3 +48,8 @@ their products.
 ```bash
 npm run verify
 ```
+
+## Licence
+
+The code is under the [MIT License](LICENSE). The bundled typeface, Alegreya, is under the
+[SIL Open Font License](https://openfontlicense.org).
